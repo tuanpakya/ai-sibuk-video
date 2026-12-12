@@ -1,0 +1,9 @@
+klip/
+*.log
+bg/ref-google/
+cover/ref/
+video/*.mp4
+bg/*.png
+cover/sheet-*.jpg
+cover/ref/
+*.png.tmp
