@@ -1,6 +1,6 @@
 """Jana LUT .cube yang memadankan warna/lighting klip AI dengan rakaman asli user.
 Lab: padanan histogram L (quantile, kekuatan S_L) + pindahan min/std a,b (Reinhard, kekuatan S_AB).
-Guna: python tools/padan_lut.py <asli.mp4> <klip.mp4> <out.cube> [S_L] [S_AB]
+Guna: python tools/padan_lut.py <asli.mp4|gambar> <klip.mp4> <out.cube> [S_L] [S_AB]
 """
 import subprocess, sys
 import numpy as np
@@ -8,6 +8,13 @@ import numpy as np
 W, H = 135, 240
 
 def frames(path, n=40):
+    if path.lower().endswith((".jpg", ".jpeg", ".png", ".webp")):
+        from PIL import Image
+        im = Image.open(path).convert("RGB")
+        a = np.asarray(im).astype(np.float64)
+        rows = np.where(a.mean(2).mean(1) > 8)[0]          # buang bar hitam atas/bawah
+        a = a[rows[0] + 4: rows[-1] - 4]
+        return a.reshape(-1, 3) / 255.0
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
                                capture_output=True, text=True).stdout)
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-vf", f"fps={n/dur},scale={W}:{H}",
