@@ -75,3 +75,11 @@ Balasan untuk pengomen (DM / balas komen):
 
 ## 9. Waktu post
 Utama **5:00–5:30 ptg**; kedua **8:30–9:00 mlm**.
+
+## Versi 15 s (v2 — lebih real)
+Maklum balas v1: "masih nampak AI, jangan masukkan benda tak logik". Perubahan: tiada aksi melampau, watak tak bercakap (VO Pakya sahaja), 6 shot tenang, tiada kad hitam/ZZZ/kad langkah, grade lebih lembut, tiada kilat putih.
+
+VO (14.8 s): "Tauke, tak sempat rakam video TikTok? Siang jaga gerai, malam dah penat. Sekarang guna AI jaa. Claude tulis skrip, ChatGPT kemas gambar, LiveLah siapkan video. Komen AI, Pakya bagi caranya."
+
+Visual: KA (`aij_930PgwmIiWHR3V-G`, Flash 10 s) layan pelanggan + lap peluh/tengok phone → K3 taip, snap gambar balang, tengok phone senyum, kopi + CTA KOMEN AI.
+Render: `python tools/cantum15.py` → `video/AISibuk-15s-v2.mp4` (15.4 s). Caption: `caption-ai-sibuk-15s.md`.
