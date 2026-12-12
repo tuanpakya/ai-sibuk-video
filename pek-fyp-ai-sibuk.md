@@ -87,3 +87,7 @@ Render: `python tools/cantum15.py` → `video/AISibuk-15s-v2.mp4` (15.4 s). Capt
 ## Versi 15 s v3 — rupa phone murah
 Maklum balas v2: "lighting nampak AI, buat macam rekod guna phone murah, ada kabur2 sikit".
 Klip, VO, sari kata sama; rantai `GRADE` diganti (`tools/cantum15-murah.py`): buang LUT filem + vignette, turun ke 432×768 dan besar semula (bilinear), noise reduction kuat (kulit berlilin), highlight pecah + mentol kembang (bloom), white balance phone, auto-exposure bernafas, fokus hunting (kabur sekejap awal shot + tengah), goyang + jitter, 24 fps + tmix, oversharpen, grain kasar, mampatan 650 kbps. Output `video/AISibuk-15s-v3.mp4`.
+
+## Versi 15 s v4 — phone murah dijana terus oleh LiveLah
+Maklum balas v3: "teruk sangat blur, generate direct guna LiveLah". Klip baharu dengan prompt "raw video recorded on a cheap budget Android phone… slightly soft focus, noise, blown-out bulbs/window, flat colours, autofocus/auto-exposure adjusting, not cinematic":
+KA2 `aij_hqBPvqWP2oUSDcap` (gerai), KB `aij_pzXwJugGnAFkeYcQ` (dapur). Edit tanpa grade/kabur tambahan (`tools/cantum15-live.py`) → `video/AISibuk-15s-v4.mp4` (15.0 s).
