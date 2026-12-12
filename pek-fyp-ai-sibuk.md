@@ -83,3 +83,7 @@ VO (14.8 s): "Tauke, tak sempat rakam video TikTok? Siang jaga gerai, malam dah 
 
 Visual: KA (`aij_930PgwmIiWHR3V-G`, Flash 10 s) layan pelanggan + lap peluh/tengok phone → K3 taip, snap gambar balang, tengok phone senyum, kopi + CTA KOMEN AI.
 Render: `python tools/cantum15.py` → `video/AISibuk-15s-v2.mp4` (15.4 s). Caption: `caption-ai-sibuk-15s.md`.
+
+## Versi 15 s v3 — rupa phone murah
+Maklum balas v2: "lighting nampak AI, buat macam rekod guna phone murah, ada kabur2 sikit".
+Klip, VO, sari kata sama; rantai `GRADE` diganti (`tools/cantum15-murah.py`): buang LUT filem + vignette, turun ke 432×768 dan besar semula (bilinear), noise reduction kuat (kulit berlilin), highlight pecah + mentol kembang (bloom), white balance phone, auto-exposure bernafas, fokus hunting (kabur sekejap awal shot + tengah), goyang + jitter, 24 fps + tmix, oversharpen, grain kasar, mampatan 650 kbps. Output `video/AISibuk-15s-v3.mp4`.
